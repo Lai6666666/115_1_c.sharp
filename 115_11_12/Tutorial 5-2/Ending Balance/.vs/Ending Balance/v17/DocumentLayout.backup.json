@@ -26,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs",
+              "RelativeDocumentMoniker": "Ending Balance\\Form1.cs",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs",
+              "RelativeToolTip": "Ending Balance\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T06:24:42.673Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -64,25 +77,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs",
-              "RelativeDocumentMoniker": "Ending Balance\\Form1.cs",
-              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs*",
-              "RelativeToolTip": "Ending Balance\\Form1.cs*",
-              "ViewState": "AgIAAA4AAAAAAAAAAADwvyEAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-26T06:24:42.673Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs [\u8A2D\u8A08]",
               "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs",
               "RelativeDocumentMoniker": "Ending Balance\\Form1.cs",
-              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs [\u8A2D\u8A08]*",
-              "RelativeToolTip": "Ending Balance\\Form1.cs [\u8A2D\u8A08]*",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\115_11_12\\Tutorial 5-2\\Ending Balance\\Ending Balance\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "Ending Balance\\Form1.cs [\u8A2D\u8A08]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-26T06:24:37.358Z",
               "EditorCaption": " [\u8A2D\u8A08]"

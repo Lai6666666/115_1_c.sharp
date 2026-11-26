@@ -1,0 +1,277 @@
+﻿20 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_12\Tutorial 4-6\Time Zone\Form1.cs>
+    // Lines 50 to 70
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_12\Tutorial 4-6\Time Zone\Form1.cs>
+    // Lines 19 to 49
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\Form1.cs>
+    File: `Chapter 05/Tutorial 5-6/South America/South America/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace South_America
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void getCountriesButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是取得國家按鈕的點擊事件處理程式。
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_19\校園器材借用費試算\EquipmentRental\RentalForm.cs>
+    // Lines 71 to 73
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\bin\Debug\Countries.txt>
+    File: `Chapter 05/Tutorial 5-6/South America/South America/bin/Debug/Countries.txt`
+```text
+Argentina
+Bolivia
+Brazil
+Chile
+Colombia
+Ecuador
+Falkland Islands
+French Guiana
+Guyana
+Paraguay
+Peru
+Suriname
+Uruguay
+Venezuela
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\bin\Debug\Countries.txt>
+    File: `Chapter 05/Tutorial 5-6/South America/South America/bin/Debug/Countries.txt`
+```text
+Argentina
+Bolivia
+Brazil
+Chile
+Colombia
+Ecuador
+Falkland Islands
+French Guiana
+Guyana
+Paraguay
+Peru
+Suriname
+Uruguay
+Venezuela
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-9\Load Event\Load Event\bin\Debug\Countries.txt>
+    File: `Chapter 05/Tutorial 5-9/Load Event/Load Event/bin/Debug/Countries.txt`
+```text
+Argentina
+Bolivia
+Brazil
+Chile
+Colombia
+Ecuador
+Falkland Islands
+French Guiana
+Guyana
+Paraguay
+Peru
+Suriname
+Uruguay
+Venezuela
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-9\Load Event\Load Event\bin\Debug\Countries.txt>
+    File: `Chapter 05/Tutorial 5-9/Load Event/Load Event/bin/Debug/Countries.txt`
+```text
+Argentina
+Bolivia
+Brazil
+Chile
+Colombia
+Ecuador
+Falkland Islands
+French Guiana
+Guyana
+Paraguay
+Peru
+Suriname
+Uruguay
+Venezuela
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+
+// Version information for an assembly consists of the following four values:
+//
+//      Major Version
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    // Lines 27 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\obj\x86\Debug\South America.csproj.FileListAbsolute.txt>
+    // Lines 38 to 42
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\Chapter 05\Tutorial 5-6\South America\South America\obj\x86\Debug\South America.csproj.FileListAbsolute.txt>
+    // Lines 34 to 38
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Properties\AssemblyInfo.cs>
+    File: `115_11_05/Tutorial 4-1-2/Test Score Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Score Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Test Score Average")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c9348083-8561-4b1d-b6bd-884555187a4c")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_12\Tutorial 5-2\Ending Balance\Ending Balance\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_12\Tutorial 5-2\Ending Balance\Ending Balance\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_10_15\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    File: `115_10_15/Tutorial 3-1/Birth Date String/Birth Date String/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Birth Date String")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Birth Date String")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("d57bac98-29fc-48c5-96b4-1c310094bfb9")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_10_15\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    File: `115_10_15/Tutorial 3-1/Birth Date String/Birth Date String/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Birth Date String")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Birth Date String")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("d57bac98-29fc-48c5-96b4-1c310094bfb9")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_05\Tutorial 4-1-3\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_c.sharp\115_11_05\Tutorial 4-1-3\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
