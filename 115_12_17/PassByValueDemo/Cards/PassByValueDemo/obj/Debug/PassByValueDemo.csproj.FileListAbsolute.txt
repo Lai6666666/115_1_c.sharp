@@ -1,0 +1,9 @@
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\bin\Debug\PassByValueDemo.exe.config
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\bin\Debug\PassByValueDemo.exe
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\bin\Debug\PassByValueDemo.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.exe
+C:\Users\m303\Desktop\115_1_c.sharp\115_12_17\Tutorial 6-2\Cards\PassByValueDemo\obj\Debug\PassByValueDemo.pdb
