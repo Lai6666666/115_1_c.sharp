@@ -1,0 +1,17 @@
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\bin\Debug\net8.0-windows\SpaceRobot.exe
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\bin\Debug\net8.0-windows\SpaceRobot.deps.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\bin\Debug\net8.0-windows\SpaceRobot.runtimeconfig.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\bin\Debug\net8.0-windows\SpaceRobot.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\bin\Debug\net8.0-windows\SpaceRobot.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.Form1.resources
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.AssemblyInfoInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.AssemblyInfo.cs
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.sourcelink.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\refint\SpaceRobot.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\SpaceRobot.genruntimeconfig.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam2_SpaceRobot\Student\SpaceRobot\obj\Debug\net8.0-windows\ref\SpaceRobot.dll

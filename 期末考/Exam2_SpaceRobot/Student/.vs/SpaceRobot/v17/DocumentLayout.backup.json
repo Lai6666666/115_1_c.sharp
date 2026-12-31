@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|c:\\users\\m303\\desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\exam2_spacerobot\\student\\spacerobot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|solutionrelative:spacerobot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|c:\\users\\m303\\desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\exam2_spacerobot\\student\\spacerobot\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|solutionrelative:spacerobot\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|c:\\users\\m303\\desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\exam2_spacerobot\\student\\spacerobot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|solutionrelative:spacerobot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|c:\\users\\m303\\desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\exam2_spacerobot\\student\\spacerobot\\spacerobot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D3DD6E9-00DF-4330-B175-866CB3B6DD70}|SpaceRobot\\SpaceRobot.csproj|solutionrelative:spacerobot\\spacerobot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SpaceRobot\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.Designer.cs",
+              "RelativeToolTip": "SpaceRobot\\Form1.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T07:38:29.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.cs",
+              "RelativeDocumentMoniker": "SpaceRobot\\Form1.cs",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.cs",
+              "RelativeToolTip": "SpaceRobot\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T07:38:29.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.cs",
+              "RelativeDocumentMoniker": "SpaceRobot\\Form1.cs",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "SpaceRobot\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T07:35:33.701Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpaceRobot.csproj",
+              "DocumentMoniker": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\SpaceRobot.csproj",
+              "RelativeDocumentMoniker": "SpaceRobot\\SpaceRobot.csproj",
+              "ToolTip": "C:\\Users\\m303\\Desktop\\115_1_c.sharp\\\u671F\u672B\u8003\\Exam2_SpaceRobot\\Student\\SpaceRobot\\SpaceRobot.csproj",
+              "RelativeToolTip": "SpaceRobot\\SpaceRobot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-31T07:35:29.332Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

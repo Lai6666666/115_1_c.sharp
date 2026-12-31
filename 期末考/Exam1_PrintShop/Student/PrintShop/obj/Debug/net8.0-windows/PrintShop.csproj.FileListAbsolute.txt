@@ -1,0 +1,17 @@
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.Form1.resources
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.AssemblyInfoInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.AssemblyInfo.cs
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.sourcelink.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\bin\Debug\net8.0-windows\PrintShop.exe
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\bin\Debug\net8.0-windows\PrintShop.deps.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\bin\Debug\net8.0-windows\PrintShop.runtimeconfig.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\bin\Debug\net8.0-windows\PrintShop.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\bin\Debug\net8.0-windows\PrintShop.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\refint\PrintShop.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\PrintShop.genruntimeconfig.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam1_PrintShop\Student\PrintShop\obj\Debug\net8.0-windows\ref\PrintShop.dll

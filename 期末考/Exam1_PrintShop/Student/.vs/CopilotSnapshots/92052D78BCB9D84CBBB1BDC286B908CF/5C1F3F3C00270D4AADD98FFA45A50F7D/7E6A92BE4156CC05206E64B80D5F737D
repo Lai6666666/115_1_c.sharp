@@ -1,0 +1,75 @@
+﻿using System.Windows.Forms;
+using System;
+using System.Windows.Forms;
+
+namespace PrintShop
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void buttonCalculate_Click(object sender, EventArgs e)
+        {
+            int copies;
+            bool isValid = int.TryParse(textBoxCopies.Text, out copies);
+
+            if (!isValid || copies < 1 || copies > 100)
+            {
+                labelError.Text = "請輸入 1 到 100 之間的整數。";
+                labelUnitPrice.Text = "—";
+                labelBindingFee.Text = "—";
+                labelTotal.Text = "—";
+                return;
+            }
+
+            int unitPrice;
+            if (radioButtonBlackWhite.Checked)
+            {
+                if (copies >= 30)
+                {
+                    unitPrice = 1;
+                }
+                else
+                {
+                    unitPrice = 2;
+                }
+            }
+            else
+            {
+                unitPrice = 5;
+            }
+
+            int bindingFee;
+            if (checkBoxBinding.Checked)
+            {
+                bindingFee = 10;
+            }
+            else
+            {
+                bindingFee = 0;
+            }
+
+            int total = copies * unitPrice + bindingFee;
+
+            labelError.Text = "";
+            labelUnitPrice.Text = unitPrice.ToString() + " 元";
+            labelBindingFee.Text = bindingFee.ToString() + " 元";
+            labelTotal.Text = total.ToString() + " 元";
+        }
+
+        private void buttonClear_Click(object sender, EventArgs e)
+        {
+            textBoxCopies.Text = "";
+            labelError.Text = "";
+            radioButtonBlackWhite.Checked = true;
+            radioButtonColor.Checked = false;
+            checkBoxBinding.Checked = false;
+            labelUnitPrice.Text = "—";
+            labelBindingFee.Text = "—";
+            labelTotal.Text = "—";
+        }
+    }
+}

@@ -1,0 +1,17 @@
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\bin\Debug\net8.0-windows\RaceResults.exe
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\bin\Debug\net8.0-windows\RaceResults.deps.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\bin\Debug\net8.0-windows\RaceResults.runtimeconfig.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\bin\Debug\net8.0-windows\RaceResults.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\bin\Debug\net8.0-windows\RaceResults.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.Form1.resources
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.AssemblyInfoInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.AssemblyInfo.cs
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.sourcelink.json
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\refint\RaceResults.dll
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.pdb
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\RaceResults.genruntimeconfig.cache
+C:\Users\m303\Desktop\115_1_c.sharp\期末考\Exam3_RaceResults\Student\RaceResults\obj\Debug\net8.0-windows\ref\RaceResults.dll

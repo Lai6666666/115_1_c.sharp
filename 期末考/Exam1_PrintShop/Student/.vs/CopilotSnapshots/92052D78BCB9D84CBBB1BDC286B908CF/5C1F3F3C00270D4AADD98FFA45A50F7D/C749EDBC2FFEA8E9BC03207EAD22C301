@@ -1,0 +1,153 @@
+﻿namespace PrintShop
+using System;
+using System.Windows.Forms;
+
+namespace PrintShop {
+    partial class Form1
+    {
+        private System.Windows.Forms.Label labelCopies;
+        private System.Windows.Forms.TextBox textBoxCopies;
+        private System.Windows.Forms.GroupBox groupBoxPrintType;
+        private System.Windows.Forms.RadioButton radioButtonBlackWhite;
+        private System.Windows.Forms.RadioButton radioButtonColor;
+        private System.Windows.Forms.CheckBox checkBoxBinding;
+        private System.Windows.Forms.Button buttonCalculate;
+        private System.Windows.Forms.Button buttonClear;
+        private System.Windows.Forms.Label labelError;
+        private System.Windows.Forms.Label labelUnitPriceTitle;
+        private System.Windows.Forms.Label labelUnitPrice;
+        private System.Windows.Forms.Label labelBindingFeeTitle;
+        private System.Windows.Forms.Label labelBindingFee;
+        private System.Windows.Forms.Label labelTotalTitle;
+        private System.Windows.Forms.Label labelTotal;
+
+        private void InitializeComponent()
+        {
+            labelCopies = new Label();
+            textBoxCopies = new TextBox();
+            groupBoxPrintType = new GroupBox();
+            radioButtonBlackWhite = new RadioButton();
+            radioButtonColor = new RadioButton();
+            checkBoxBinding = new CheckBox();
+            buttonCalculate = new Button();
+            buttonClear = new Button();
+            labelError = new Label();
+            labelUnitPriceTitle = new Label();
+            labelUnitPrice = new Label();
+            labelBindingFeeTitle = new Label();
+            labelBindingFee = new Label();
+            labelTotalTitle = new Label();
+            labelTotal = new Label();
+            groupBoxPrintType.SuspendLayout();
+            SuspendLayout();
+
+            AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(520, 360);
+            Name = "Form1";
+            Text = "列印店計費";
+
+            labelCopies.AutoSize = true;
+            labelCopies.Location = new System.Drawing.Point(35, 30);
+            labelCopies.Name = "labelCopies";
+            labelCopies.Size = new System.Drawing.Size(55, 15);
+            labelCopies.Text = "張數：";
+
+            textBoxCopies.Location = new System.Drawing.Point(105, 27);
+            textBoxCopies.Name = "textBoxCopies";
+            textBoxCopies.Size = new System.Drawing.Size(150, 23);
+
+            groupBoxPrintType.Controls.Add(radioButtonColor);
+            groupBoxPrintType.Controls.Add(radioButtonBlackWhite);
+            groupBoxPrintType.Location = new System.Drawing.Point(35, 70);
+            groupBoxPrintType.Name = "groupBoxPrintType";
+            groupBoxPrintType.Size = new System.Drawing.Size(220, 90);
+            groupBoxPrintType.Text = "列印類型";
+
+            radioButtonBlackWhite.AutoSize = true;
+            radioButtonBlackWhite.Checked = true;
+            radioButtonBlackWhite.Location = new System.Drawing.Point(20, 25);
+            radioButtonBlackWhite.Name = "radioButtonBlackWhite";
+            radioButtonBlackWhite.Size = new System.Drawing.Size(61, 19);
+            radioButtonBlackWhite.Text = "黑白";
+            radioButtonBlackWhite.UseVisualStyleBackColor = true;
+
+            radioButtonColor.AutoSize = true;
+            radioButtonColor.Location = new System.Drawing.Point(20, 55);
+            radioButtonColor.Name = "radioButtonColor";
+            radioButtonColor.Size = new System.Drawing.Size(61, 19);
+            radioButtonColor.Text = "彩色";
+            radioButtonColor.UseVisualStyleBackColor = true;
+
+            checkBoxBinding.AutoSize = true;
+            checkBoxBinding.Location = new System.Drawing.Point(290, 78);
+            checkBoxBinding.Name = "checkBoxBinding";
+            checkBoxBinding.Size = new System.Drawing.Size(62, 19);
+            checkBoxBinding.Text = "裝訂";
+            checkBoxBinding.UseVisualStyleBackColor = true;
+
+            buttonCalculate.Location = new System.Drawing.Point(290, 120);
+            buttonCalculate.Name = "buttonCalculate";
+            buttonCalculate.Size = new System.Drawing.Size(85, 30);
+            buttonCalculate.Text = "試算";
+            buttonCalculate.UseVisualStyleBackColor = true;
+            buttonCalculate.Click += new EventHandler(buttonCalculate_Click);
+
+            buttonClear.Location = new System.Drawing.Point(390, 120);
+            buttonClear.Name = "buttonClear";
+            buttonClear.Size = new System.Drawing.Size(85, 30);
+            buttonClear.Text = "清除";
+            buttonClear.UseVisualStyleBackColor = true;
+            buttonClear.Click += new EventHandler(buttonClear_Click);
+
+            labelError.AutoSize = true;
+            labelError.ForeColor = System.Drawing.Color.Red;
+            labelError.Location = new System.Drawing.Point(35, 180);
+            labelError.Name = "labelError";
+            labelError.Size = new System.Drawing.Size(0, 15);
+
+            labelUnitPriceTitle.AutoSize = true;
+            labelUnitPriceTitle.Location = new System.Drawing.Point(35, 225);
+            labelUnitPriceTitle.Text = "每張單價：";
+            labelUnitPrice = CreateResultLabel("labelUnitPrice", 145, 225);
+            labelBindingFeeTitle.AutoSize = true;
+            labelBindingFeeTitle.Location = new System.Drawing.Point(35, 260);
+            labelBindingFeeTitle.Text = "裝訂費：";
+            labelBindingFee = CreateResultLabel("labelBindingFee", 145, 260);
+            labelTotalTitle.AutoSize = true;
+            labelTotalTitle.Location = new System.Drawing.Point(280, 225);
+            labelTotalTitle.Text = "應付金額：";
+            labelTotal = CreateResultLabel("labelTotal", 380, 225);
+
+            Controls.Add(labelCopies);
+            Controls.Add(textBoxCopies);
+            Controls.Add(groupBoxPrintType);
+            Controls.Add(checkBoxBinding);
+            Controls.Add(buttonCalculate);
+            Controls.Add(buttonClear);
+            Controls.Add(labelError);
+            Controls.Add(labelUnitPriceTitle);
+            Controls.Add(labelUnitPrice);
+            Controls.Add(labelBindingFeeTitle);
+            Controls.Add(labelBindingFee);
+            Controls.Add(labelTotalTitle);
+            Controls.Add(labelTotal);
+            groupBoxPrintType.ResumeLayout(false);
+            groupBoxPrintType.PerformLayout();
+
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        private Label CreateResultLabel(string name, int x, int y)
+        {
+            Label resultLabel = new Label();
+            resultLabel.AutoSize = true;
+            resultLabel.Location = new System.Drawing.Point(x, y);
+            resultLabel.Name = name;
+            resultLabel.Size = new System.Drawing.Size(22, 15);
+            resultLabel.Text = "—";
+            return resultLabel;
+    }
+    }
+}
